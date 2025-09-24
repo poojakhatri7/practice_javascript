@@ -1,0 +1,26 @@
+    <button id="btn">Click Me</button>
+    <script>
+  const btn = document.getElementById("btn");
+
+  btn.onclick = function () {
+    alert("First handler");
+  };
+
+  // Overwrites the first one ❌
+  btn.onclick = function () {
+    alert("Second handler");
+  };
+</script>
+    <button id="btn1">Click Me</button>
+
+<script>
+  const btn1 = document.getElementById("btn");
+
+  btn1.addEventListener("click", () => {
+    alert("First handler");
+  });
+
+  btn1.addEventListener("click", () => {
+    alert("Second handler");
+  });
+</script>
